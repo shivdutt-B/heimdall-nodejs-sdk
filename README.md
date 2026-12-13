@@ -1,4 +1,4 @@
-# 🛡️ heimdall-nodejs-sdk
+# heimdall-nodejs-sdk
 
 [![npm version](https://img.shields.io/npm/v/heimdall-nodejs-sdk.svg)](https://www.npmjs.com/package/heimdall-nodejs-sdk)
 [![license](https://img.shields.io/npm/l/heimdall-nodejs-sdk)](./LICENSE)
@@ -11,18 +11,18 @@
 
 ---
 
-## 🚀 Features
+## Features
 
-- 🔁 Keeps servers warm via automated pinging
-- 🔒 Prevents endpoint tampering
-- 📊 Reports memory usage (heap & RSS)
-- 🌐 Built-in CORS support
-- ⚙️ Customizable endpoint path
-- 🧩 Simple, plug-and-play Express support
+- Keeps servers warm via automated pinging
+- Prevents endpoint tampering
+- Reports memory usage (heap & RSS)
+- Built-in CORS support
+- Customizable endpoint path
+- Simple, plug-and-play Express support
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 npm install heimdall-nodejs-sdk
@@ -30,7 +30,7 @@ npm install heimdall-nodejs-sdk
 
 ---
 
-## 🛠️ Usage
+## Usage
 
 ### Basic Usage
 
@@ -51,7 +51,7 @@ app.listen(3000, () => console.log("Server running on port 3000"));
 ```
 
 
-## 🔒 Security
+## Security
 
 Heimdall is designed with security in mind:
 
@@ -64,7 +64,7 @@ Heimdall is designed with security in mind:
 ---
 
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
@@ -76,18 +76,18 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Inspired by the need to keep free-tier servers warm
 - Named after Heimdall, the Norse god who guards the Bifrost bridge
-- Built with ❤️ for the Node.js community
+- Built with love for the Node.js community
 
 ---
 
-**Keep your servers vigilant with Heimdall! 🛡️**
+**Keep your servers vigilant with Heimdall!**

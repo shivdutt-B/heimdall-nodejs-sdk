@@ -17,7 +17,6 @@ function registerPing(app, route = "/__ping__") {
     });
   });
 
-  console.log(`[Heimdall] Ping route registered at ${route}`);
 }
 
 module.exports = {
